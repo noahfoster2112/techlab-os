@@ -18,7 +18,7 @@ An interactive networking and IT support training simulator. The Campus Pro edit
 
 ## Primeiro exercício
 
-Na tela inicial, clique em **Continuar** e entre no Windows da Juliana. Use a oficina de comandos para comparar `ipconfig /all`, `ping` e `nslookup`. Comece verificando o endereço IP e o gateway, depois compare a conectividade por endereço com a resolução por nome. Registre a primeira evidência antes de pedir uma dica.
+Na tela inicial, clique em **Continuar** e entre no Windows da Juliana. Abra **Prompt de Comando** para comparar `ipconfig /all`, `ping` e `nslookup`. Comece verificando o endereço IP e o gateway, depois compare a conectividade por endereço com a resolução por nome. Registre a primeira evidência antes de pedir uma dica.
 
 Se está começando do zero, abra **Estudar na Academia** e comece pela aula **O que é uma rede?**.
 
